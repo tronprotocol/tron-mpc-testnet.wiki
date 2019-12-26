@@ -1,5 +1,16 @@
 
 Participants:
 
+* Crypto Guy 
+  - 84ff43fc36769737788a0414a7c4731c1e6ce942b7d920d2ed37010c67017df2af295ce6fc9bdf3c40c8ec7be609ab10dcbf4414c36eae9a1aa8dd78eb50eadf
+
+* Marco - TRON Family
+  - d9b7b2dcfd5855ae5034368fcf7c60aee2f3f9303d9de4e18e8352ac64514cdf587566d0acee0c30a1159f36ec1a9ca35aff440fca9bc3eb531523aca52178bf
+
+* Fernando - CryptoChain
+  - 43c28848660cce3ed4978ec780c001f86cc83196c4b3ab0c9fb8baac07e2cced3c68044240c44aabc27495db9a5ef224836a02b0706a20eaca1f57db62e6c982
+
+* Beacon
+  - ff408fb0be853d9f3534b80bb32436dd826507b2455c9ddb0eb6bbc8b1de46251c24d454eda4692d7d347b50aea41bac024542a34f364fc72fa41df9c06951d
 
 see more detail on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/tron-mpc-testnet.
